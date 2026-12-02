@@ -1,7 +1,7 @@
 {
   "prefix": "https://assets.cms.plateau.reearth.io/assets/",
-  "contentHash": "32b0757a9ce0414901892e4d12fedd960e31c7b89310036036335f0ec0fe03fa",
-  "count": 448,
+  "contentHash": "a14b7e53c14817a199bbc15ad34544b31ffdc8e47227d9059a07654f9045f6c5",
+  "count": 446,
   "areas": {
     "10201": {
       "name": "前橋市",
@@ -2367,7 +2367,7 @@
       }
     },
     "12347": {
-      "name": "多古町",
+      "name": "多古町（テスト）",
       "pref": "千葉県",
       "year": 2025,
       "b1": "b1/2e3806-56c4-4a0f-be0e-ea53ee208817/12347_tako-machi_city_2025_citygml_1_op_bldg_3dtiles_lod1/tileset.json",
@@ -16526,7 +16526,7 @@
       }
     },
     "39201": {
-      "name": "高知市",
+      "name": "高知市​",
       "pref": "高知県",
       "year": 2023,
       "b1": "44/c74c8d-90b5-4668-af36-60fd131a4b91/39201_kouchi-shi_pref_2023_citygml_2_op_bldg_3dtiles_lod1/tileset.json",
@@ -16540,44 +16540,6 @@
         {
           "label": "国分川水系久万川",
           "url": "c8/0dab9a-99f0-4cdd-ae39-89b9319879e5/39201_kouchi-shi_pref_2023_citygml_2_op_fld_pref_kokubugawa_kumagawa_3dtiles_l2_no_texture/tileset.json"
-        }
-      ],
-      "urf": {}
-    },
-    "39203": {
-      "name": "安芸市",
-      "pref": "高知県",
-      "year": 2025,
-      "b1": "01/cda434-0b6d-4af1-8759-9d906011484d/39203_aki-shi_pref_2025_citygml_1_op_bldg_3dtiles_lod1/tileset.json",
-      "b2": "7c/5d01ea-8675-4541-b42f-3678d5fa6247/39203_aki-shi_pref_2025_citygml_1_op_bldg_3dtiles_lod2/tileset.json",
-      "b2n": "24/3a8987-91a7-4f2f-b48b-bc81cf09c852/39203_aki-shi_pref_2025_citygml_1_op_bldg_3dtiles_lod2_no_texture/tileset.json",
-      "fld": [
-        {
-          "label": "安芸川水系安芸川・尾川川・江川川・八ノ谷川・見谷川",
-          "url": "4b/971e44-b318-4c33-92ab-d9fdbf416b2e/39203_aki-shi_pref_2025_citygml_1_op_fld_pref_akigawa_akigawa-ogawagawa-etc_3dtiles_l2_no_texture/tileset.json"
-        },
-        {
-          "label": "伊尾木川水系伊尾木川",
-          "url": "46/8881cf-2069-4343-9938-8d8b61336c3c/39203_aki-shi_pref_2025_citygml_1_op_fld_pref_iokigawa_iokigawa_3dtiles_l2_no_texture/tileset.json"
-        }
-      ],
-      "urf": {}
-    },
-    "39211": {
-      "name": "香南市",
-      "pref": "高知県",
-      "year": 2025,
-      "b1": "05/265137-b3d1-4ccb-93e9-df7a45d34cac/39211_konan-shi_pref_2025_citygml_1_op_bldg_3dtiles_lod1/tileset.json",
-      "b2": "7a/1af4e7-7016-4e12-854b-d6025572c4ba/39211_konan-shi_pref_2025_citygml_1_op_bldg_3dtiles_lod2/tileset.json",
-      "b2n": "5e/35de45-9c97-4ff7-9b3e-9219f82ab182/39211_konan-shi_pref_2025_citygml_1_op_bldg_3dtiles_lod2_no_texture/tileset.json",
-      "fld": [
-        {
-          "label": "香宗川水系香宗川・中西川・烏川・瀬戸川・下井川・上井川・山北川・山南川・鎌井谷川",
-          "url": "6d/9e42f7-1228-4217-8742-8dae09dcb1f4/39211_konan-shi_pref_2025_citygml_1_op_fld_pref_kousougawa_kousougawa-nakanishigawa-etc_3dtiles_l2_no_texture/tileset.json"
-        },
-        {
-          "label": "物部川水系物部川",
-          "url": "90/ecca3f-29d0-4a39-8916-e625cdb2be0d/39211_konan-shi_pref_2025_citygml_1_op_fld_natl_monobegawa_monobegawa_3dtiles_l2_no_texture/tileset.json"
         }
       ],
       "urf": {}
